@@ -33,7 +33,6 @@ let count = {
 };
 
 for (let i = 0; i < 1000000; i++) {
-  shuffle(unshuffledArray);
   count[shuffle(unshuffledArray).join('')]++;
 }
 
